@@ -1,0 +1,1 @@
+select insee,nom,superficie from communes order by superficie;
